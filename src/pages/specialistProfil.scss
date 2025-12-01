@@ -1,0 +1,109 @@
+@import "../styles/variables";
+@import "../styles/mixins";
+
+.spec-profile {
+  padding: 40px 20px;
+
+  .profile-grid {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 40px;
+    align-items: start;
+
+    @include mobile {
+      grid-template-columns: 1fr;
+      text-align: center;
+    }
+  }
+
+ 
+  .left {
+    @include card;
+    padding: 24px;
+    text-align: center;
+
+    img {
+      width: 180px;
+      height: 180px;
+      border-radius: 50%;
+      object-fit: cover;
+      margin-bottom: 20px;
+      border: 4px solid rgba(46, 139, 87, 0.25);
+    }
+
+    h2 {
+      margin-bottom: 8px;
+      color: $dark-green;
+      font-size: 1.6rem;
+      font-weight: 700;
+    }
+
+    .role {
+      color: $gray;
+      font-size: 1rem;
+      margin-bottom: 6px;
+    }
+
+    p {
+      margin-bottom: 8px;
+      color: $text;
+    }
+
+    .price {
+      font-weight: 700;
+      color: $green;
+      margin-bottom: 14px;
+    }
+
+    .btn {
+      width: 100%;
+      margin-top: 16px;
+    }
+  }
+
+ 
+  .right {
+    @include card;
+    padding: 28px;
+
+    h3 {
+      color: $dark-green;
+      margin-bottom: 10px;
+      font-size: 1.4rem;
+    }
+
+    p {
+      color: $text;
+      margin-bottom: 20px;
+      line-height: 1.5;
+    }
+
+    h4 {
+      color: $dark-green;
+      margin-bottom: 12px;
+      font-size: 1.2rem;
+      margin-top: 10px;
+    }
+
+   
+    .video-placeholder {
+      background: rgba(76, 175, 80, 0.08);
+      border: 1px dashed $green;
+      padding: 20px;
+      border-radius: 14px;
+      text-align: center;
+
+      .video-plate {
+        margin-bottom: 14px;
+        color: $dark-green;
+        font-size: 0.95rem;
+      }
+
+      .video-actions {
+        .btn {
+          padding: 8px 18px;
+        }
+      }
+    }
+  }
+}

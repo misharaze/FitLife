@@ -1,0 +1,46 @@
+@import "../Styles//variables";
+@import "../Styles//mixins";
+
+.contacts {
+  padding: 80px 20px;
+  background: $light-green;
+  text-align: center;
+
+  h1, h2 {
+    color: $dark-green;
+    margin-bottom: 30px;
+  }
+
+  .contact-info {
+    margin-bottom: 30px;
+    p {
+      color: $gray;
+      margin: 5px 0;
+    }
+  }
+
+  .contact-form {
+    max-width: 500px;
+    margin: 0 auto;
+    @include card;
+
+    label {
+      display: block;
+      text-align: left;
+      margin-top: 10px;
+    }
+
+    input, textarea {
+      width: 100%;
+      padding: 10px;
+      border-radius: $border-radius;
+      border: 1px solid #ccc;
+      margin-top: 5px;
+    }
+
+    button {
+      margin-top: 20px;
+      width: 100%;
+    }
+}
+}

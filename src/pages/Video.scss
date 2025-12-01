@@ -1,0 +1,27 @@
+@import "../Styles/variables";
+
+.video {
+  background: linear-gradient(to bottom, $light-green, #fff);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 80vh;
+  text-align: center;
+
+  .placeholder {
+    background: #e7f7eb;
+    border: 2px dashed $green;
+    padding: 60px 40px;
+    border-radius: $border-radius;
+    max-width: 600px;
+
+    h2 {
+      color: $dark-green;
+      margin-bottom: 15px;
+    }
+
+    p {
+      color: $gray;
+    }
+  }
+}

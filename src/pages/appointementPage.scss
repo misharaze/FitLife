@@ -1,0 +1,42 @@
+@import "../Styles/variables";
+@import "../Styles/mixins";
+
+.appointment {
+  padding: 80px 20px;
+  background: $light-green;
+  h1,h2 {
+    text-align: center;
+    color: $dark-green;
+    margin-bottom: 20px;
+  }
+
+  form {
+    max-width: 600px;
+    margin: 0 auto;
+    background: #fff;
+    @include card;
+
+    input, select {
+      width: 100%;
+      padding: 10px;
+      margin-top: 10px;
+      border: 1px solid #ccc;
+      border-radius: $border-radius;
+    }
+
+    button {
+      margin-top: 20px;
+      width: 100%;
+      padding: 12px;
+      background: $green;
+      color: #fff;
+      border: none;
+      border-radius: $border-radius;
+      cursor: pointer;
+
+      &:hover {
+        background: $dark-green;
+      }
+    }
+  }
+}

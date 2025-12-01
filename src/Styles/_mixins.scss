@@ -1,0 +1,61 @@
+@import "./variables";
+
+
+@mixin card {
+  background: #fff;
+  border-radius: $border-radius;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  padding: 20px;
+  transition: $transition;
+}
+
+
+@mixin flex-center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+
+@mixin button {
+  background: $green;
+  color: #fff;
+  border: none;
+  border-radius: $border-radius;
+  padding: 10px 20px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: $transition;
+
+  &:hover {
+    background: $dark-green;
+    transform: translateY(-2px);
+  }
+}
+
+
+@mixin text-ellipsis {
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+
+@mixin grid($min: 250px, $gap: 20px) {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax($min, 1fr));
+  gap: $gap;
+}
+
+
+@mixin mobile {
+  @media (max-width: 768px) {
+    @content;
+  }
+}
+
+@mixin tablet {
+  @media (max-width: 1024px) {
+    @content;
+  }
+}
